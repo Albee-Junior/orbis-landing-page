@@ -2112,6 +2112,74 @@ img.img-fail {
 }
 
 /* ============================================================
+   17. PORTFOLIO DISCLOSURE
+   ============================================================ */
+.disclosure {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  line-height: 1.6;
+  color: var(--muted);
+  letter-spacing: 0.005em;
+  margin: 0;
+}
+
+.disclosure__icon {
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+  margin-top: 3px;
+  stroke: var(--muted-2);
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.disclosure strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Contextual notices under Security and Pricing */
+.disclosure--context {
+  margin-top: 28px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: rgba(255, 255, 255, 0.02);
+  max-width: 720px;
+}
+
+/* Full notice in the footer About block */
+.disclosure--full {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.72rem;
+  color: var(--muted);
+  max-width: 42ch;
+}
+
+/* Short always-visible footer notice */
+.disclosure--footer {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 0.7rem;
+  color: var(--muted-2);
+  justify-content: flex-start;
+}
+
+@media (min-width: 700px) {
+  .disclosure--footer {
+    text-align: left;
+  }
+}
+
+/* ============================================================
    16. REDUCED MOTION
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
