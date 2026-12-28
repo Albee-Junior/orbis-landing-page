@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#050810" />
+    <title>ORBIS — Your wealth, in perfect focus.</title>
+    <meta
+      name="description"
+      content="ORBIS is the premium analytics platform for people who take their money seriously. Track portfolios, spending and investments in one beautifully clear dashboard."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ══════════════════════ NAV ══════════════════════ -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a class="brand" href="#top" aria-label="ORBIS home">
+          <span class="brand__mark" aria-hidden="true">O</span>
+          <span class="brand__text">ORBIS<em>.</em></span>
+        </a>
+
+        <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#security">Security</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact" class="btn btn--primary btn--sm nav__cta"
+            >Start free</a
+          >
+        </nav>
+
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ══════════════════════ HERO ══════════════════════ -->
+      <section class="hero" id="top">
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__inner">
+              <span class="eyebrow">Premium analytics · SEC registered</span>
+
+              <h1 class="hero__title">
+                Your wealth, in <em>perfect focus.</em>
+              </h1>
+
+              <p class="hero__sub">
+                ORBIS is the analytics platform for people who take their money
+                seriously. Portfolios, spending, and investments — all in one
+                beautifully clear dashboard, live in real time.
+              </p>
+
+              <div class="hero__actions">
+                <a href="#contact" class="btn btn--primary">Start free trial</a>
+                <a href="#dashboard" class="btn btn--ghost"
+                  >Explore dashboard</a
+                >
+              </div>
+
+              <ul class="hero__trust">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                  256-bit encryption
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                  SEC registered
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                  FDIC insured
+                </li>
+              </ul>
+            </div>
+
+            <div class="hero__visual">
+              <canvas
+                class="hero__canvas"
+                id="heroCanvas"
+                aria-label="Animated portfolio chart"
+              ></canvas>
+
+              <div class="hero__badge">
+                <div class="hero__badge-icon">$</div>
+                <div>
+                  <div class="hero__badge-label">Total balance</div>
+                  <div class="hero__badge-value">$284,920 <em>+12.4%</em></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ TICKER ══════════════════════ -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track" id="tickerTrack">
+          <span class="tick tick--up"
+            ><strong>AAPL</strong><span>+2.34%</span></span
+          >
+          <span class="tick tick--down"
+            ><strong>MSFT</strong><span>-0.82%</span></span
+          >
+          <span class="tick tick--up"
+            ><strong>NVDA</strong><span>+4.51%</span></span
+          >
+          <span class="tick tick--up"
+            ><strong>GOOGL</strong><span>+1.18%</span></span
+          >
+          <span class="tick tick--down"
+            ><strong>TSLA</strong><span>-1.64%</span></span
+          >
+          <span class="tick tick--up"
+            ><strong>AMZN</strong><span>+0.94%</span></span
+          >
+          <span class="tick tick--down"
+            ><strong>META</strong><span>-0.36%</span></span
+          >
+          <span class="tick tick--up"
+            ><strong>SPY</strong><span>+0.78%</span></span
+          >
+          <span class="tick tick--up"
+            ><strong>QQQ</strong><span>+1.42%</span></span
+          >
+          <span class="tick tick--down"
+            ><strong>BTC</strong><span>-2.05%</span></span
+          >
+        </div>
+      </div>
+
+      <!-- ══════════════════════ FEATURES ══════════════════════ -->
+      <section class="features section-pad" id="features">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">The platform</span>
+            <h2 class="h-section">
+              Everything your money does, <em>beautifully clear.</em>
+            </h2>
+            <p class="lead">
+              Three modules, one truth. Portfolios, spending, and investments
+              live in the same place — refreshed every second, not every month.
+            </p>
+          </div>
+
+          <div class="features__grid">
+            <article class="feature reveal" style="--d: 0ms">
+              <div class="feature__media">
+                <img
+                  src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop"
+                  alt="Stock market charts on a screen"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.onerror = null;
+                    this.removeAttribute('src');
+                    this.classList.add('img-fail');
+                  "
+                />
+              </div>
+              <div class="feature__body">
+                <h3>Live portfolios</h3>
+                <p>
+                  Every position, every account, every price — refreshed in real
+                  time. See gains and losses move the moment the market does.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature reveal" style="--d: 70ms">
+              <div class="feature__media">
+                <img
+                  src="https://images.unsplash.com/photo-1642790106117-e829e14a795f?q=80&w=1200&auto=format&fit=crop"
+                  alt="Trading charts on a monitor"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.onerror = null;
+                    this.removeAttribute('src');
+                    this.classList.add('img-fail');
+                  "
+                />
+              </div>
+              <div class="feature__body">
+                <h3>Spending intelligence</h3>
+                <p>
+                  Every transaction, categorised automatically. See where your
+                  money actually goes — not where you think it goes.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature reveal" style="--d: 140ms">
+              <div class="feature__media">
+                <img
+                  src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200&auto=format&fit=crop"
+                  alt="Financial analytics dashboard"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.onerror = null;
+                    this.removeAttribute('src');
+                    this.classList.add('img-fail');
+                  "
+                />
+              </div>
+              <div class="feature__body">
+                <h3>Forward projections</h3>
+                <p>
+                  Roll forward 12 months and see the shape of your future. Model
+                  scenarios, adjust contributions, and watch the numbers
+                  respond.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ DASHBOARD SHOWCASE ══════════════════════ -->
+      <section class="showcase section-pad" id="dashboard">
+        <div class="container">
+          <div class="showcase__intro reveal">
+            <span class="eyebrow">The dashboard</span>
+            <h2 class="h-section">Every dollar, <em>in one place.</em></h2>
+            <p class="lead" style="margin-top: 16px">
+              A live analytics dashboard with a real sidebar navigation — the
+              full app experience, drawn in your browser. Hover the tiles, watch
+              the charts resolve.
+            </p>
+          </div>
+
+          <div class="app reveal" id="app">
+            <!-- ═════ Sidebar ═════ -->
+            <aside
+              class="sidebar"
+              id="sidebar"
+              aria-label="Dashboard navigation"
+            >
+              <div class="sidebar__brand">
+                <span class="sidebar__brand-mark" aria-hidden="true">O</span>
+                <span class="sidebar__brand-text">ORBIS<em>.</em></span>
+                <button
+                  class="sidebar__close"
+                  id="sidebarClose"
+                  aria-label="Close sidebar"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16">
+                    <path
+                      d="M6 6l12 12M18 6L6 18"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="sidebar__label">Main</div>
+              <nav class="sidebar__nav">
+                <a
+                  class="sidebar__item is-active"
+                  href="#dashboard"
+                  aria-current="page"
+                >
+                  <svg viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="7" height="9" rx="1.5" />
+                    <rect x="14" y="3" width="7" height="5" rx="1.5" />
+                    <rect x="14" y="12" width="7" height="9" rx="1.5" />
+                    <rect x="3" y="16" width="7" height="5" rx="1.5" />
+                  </svg>
+                  Dashboard
+                </a>
+                <a class="sidebar__item" href="#dashboard">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 3v9l6 3" />
+                  </svg>
+                  Portfolio
+                </a>
+                <a class="sidebar__item" href="#dashboard">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 7h11l-3-3M20 17H9l3 3" />
+                  </svg>
+                  Transactions
+                  <span class="sidebar__badge">24</span>
+                </a>
+                <a class="sidebar__item" href="#dashboard">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 20V10M10 20V4M16 20v-8M22 20H2" />
+                  </svg>
+                  Analytics
+                </a>
+              </nav>
+
+              <div class="sidebar__label">Accounts</div>
+              <nav class="sidebar__nav">
+                <a class="sidebar__item" href="#dashboard">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="2" y="5" width="20" height="14" rx="2" />
+                    <path d="M2 10h20" />
+                  </svg>
+                  Cards
+                </a>
+                <a class="sidebar__item" href="#dashboard">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" />
+                  </svg>
+                  Transfers
+                </a>
+                <a class="sidebar__item" href="#dashboard">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                      d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"
+                    />
+                  </svg>
+                  Settings
+                </a>
+              </nav>
+
+              <div class="sidebar__spacer"></div>
+
+              <div class="sidebar__user">
+                <div class="sidebar__avatar" aria-hidden="true">AR</div>
+                <div class="sidebar__user-info">
+                  <strong>Alex Rivera</strong>
+                  <span>Premium</span>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+            </aside>
+
+            <div
+              class="sidebar-scrim"
+              id="sidebarScrim"
+              aria-hidden="true"
+            ></div>
+
+            <!-- ═════ Main area ═════ -->
+            <div class="app-main">
+              <header class="app-header">
+                <button
+                  class="sidebar-toggle"
+                  id="sidebarToggle"
+                  aria-label="Open navigation"
+                  aria-expanded="false"
+                  aria-controls="sidebar"
+                >
+                  <svg viewBox="0 0 24 24">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                  </svg>
+                </button>
+
+                <div class="app-search">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3" />
+                  </svg>
+                  <input
+                    type="text"
+                    placeholder="Search accounts, transactions…"
+                    aria-label="Search"
+                  />
+                </div>
+
+                <div class="app-actions">
+                  <button class="app-icon-btn" aria-label="Notifications">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+                      <path d="M13.7 21a2 2 0 01-3.4 0" />
+                    </svg>
+                    <span class="app-icon-btn__dot" aria-hidden="true"></span>
+                  </button>
+                  <button class="app-icon-btn" aria-label="Messages">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"
+                      />
+                    </svg>
+                  </button>
+                  <div class="app-avatar" aria-hidden="true">AR</div>
+                </div>
+              </header>
+
+              <div class="app-content">
+                <div class="greeting">
+                  <h2>Good morning, <em>Alex.</em></h2>
+                  <p>Here's what's happening with your money today.</p>
+                </div>
+
+                <!-- KPI cards -->
+                <div class="kpi-grid">
+                  <div class="kpi">
+                    <div class="kpi__label">
+                      Total balance
+                      <span class="kpi__label-icon"
+                        ><svg viewBox="0 0 24 24">
+                          <path
+                            d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"
+                          /></svg
+                      ></span>
+                    </div>
+                    <div class="kpi__value" data-count="284920" data-prefix="$">
+                      $0
+                    </div>
+                    <div class="kpi__delta kpi__delta--up">▲ 12.4%</div>
+                  </div>
+
+                  <div class="kpi">
+                    <div class="kpi__label">
+                      Monthly income
+                      <span class="kpi__label-icon"
+                        ><svg viewBox="0 0 24 24">
+                          <path d="M12 19V5M5 12l7-7 7 7" /></svg
+                      ></span>
+                    </div>
+                    <div class="kpi__value" data-count="18420" data-prefix="$">
+                      $0
+                    </div>
+                    <div class="kpi__delta kpi__delta--up">▲ 8.2%</div>
+                  </div>
+
+                  <div class="kpi">
+                    <div class="kpi__label">
+                      Monthly spend
+                      <span class="kpi__label-icon"
+                        ><svg viewBox="0 0 24 24">
+                          <path d="M12 5v14M19 12l-7 7-7-7" /></svg
+                      ></span>
+                    </div>
+                    <div class="kpi__value" data-count="6840" data-prefix="$">
+                      $0
+                    </div>
+                    <div class="kpi__delta kpi__delta--down">▼ 2.1%</div>
+                  </div>
+
+                  <div class="kpi">
+                    <div class="kpi__label">
+                      Investments
+                      <span class="kpi__label-icon"
+                        ><svg viewBox="0 0 24 24">
+                          <path d="M3 3v18h18" />
+                          <path d="M7 15l4-5 3 3 5-7" /></svg
+                      ></span>
+                    </div>
+                    <div class="kpi__value" data-count="142300" data-prefix="$">
+                      $0
+                    </div>
+                    <div class="kpi__delta kpi__delta--up">▲ 18.6%</div>
+                  </div>
+                </div>
+
+                <!-- Charts -->
+                <div class="main-grid">
+                  <div class="chart-card">
+                    <div class="chart-card__head">
+                      <span class="chart-card__title"
+                        >Portfolio performance</span
+                      >
+                      <span class="chart-card__pill">12M</span>
+                    </div>
+                    <canvas
+                      id="portfolioChart"
+                      aria-label="Portfolio performance area chart"
+                    ></canvas>
+                    <div class="chart-card__foot">
+                      <div class="chart-legend">
+                        <span><i style="background: #e8c25a"></i>Value</span>
+                        <span
+                          ><i style="background: #5b8cff"></i>Benchmark</span
+                        >
+                      </div>
+                      <span class="chart-card__change">+22.8% YTD</span>
+                    </div>
+                  </div>
+
+                  <div class="side-column">
+                    <div class="chart-card">
+                      <div class="chart-card__head">
+                        <span class="chart-card__title">Allocation</span>
+                        <span class="chart-card__meta">LIVE</span>
+                      </div>
+                      <canvas
+                        id="allocationChart"
+                        aria-label="Asset allocation donut chart"
+                      ></canvas>
+                      <div class="allocation-legend">
+                        <div class="allocation-legend__item">
+                          <span
+                            class="allocation-legend__dot"
+                            style="background: #e8c25a"
+                          ></span>
+                          Stocks
+                          <span class="allocation-legend__value">58%</span>
+                        </div>
+                        <div class="allocation-legend__item">
+                          <span
+                            class="allocation-legend__dot"
+                            style="background: #5b8cff"
+                          ></span>
+                          Bonds
+                          <span class="allocation-legend__value">22%</span>
+                        </div>
+                        <div class="allocation-legend__item">
+                          <span
+                            class="allocation-legend__dot"
+                            style="background: #3dffb0"
+                          ></span>
+                          Cash
+                          <span class="allocation-legend__value">12%</span>
+                        </div>
+                        <div class="allocation-legend__item">
+                          <span
+                            class="allocation-legend__dot"
+                            style="background: #ff5c6c"
+                          ></span>
+                          Crypto
+                          <span class="allocation-legend__value">8%</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="chart-card">
+                      <div class="chart-card__head">
+                        <span class="chart-card__title">Recent activity</span>
+                        <span class="chart-card__meta">TODAY</span>
+                      </div>
+                      <ul class="transactions">
+                        <li class="tx">
+                          <span class="tx__icon tx__icon--gold">A</span>
+                          <div class="tx__info">
+                            <div class="tx__name">Apple Inc.</div>
+                            <div class="tx__meta">BUY · 12 shares</div>
+                          </div>
+                          <span class="tx__amount">-$2,140.00</span>
+                        </li>
+                        <li class="tx">
+                          <span class="tx__icon tx__icon--green">D</span>
+                          <div class="tx__info">
+                            <div class="tx__name">Dividend</div>
+                            <div class="tx__meta">VOO · Quarterly</div>
+                          </div>
+                          <span class="tx__amount tx__amount--up"
+                            >+$142.80</span
+                          >
+                        </li>
+                        <li class="tx">
+                          <span class="tx__icon tx__icon--blue">T</span>
+                          <div class="tx__info">
+                            <div class="tx__name">Transfer to savings</div>
+                            <div class="tx__meta">Auto · Monthly</div>
+                          </div>
+                          <span class="tx__amount">-$1,000.00</span>
+                        </li>
+                        <li class="tx">
+                          <span class="tx__icon tx__icon--red">S</span>
+                          <div class="tx__info">
+                            <div class="tx__name">Subscription</div>
+                            <div class="tx__meta">Streaming · Monthly</div>
+                          </div>
+                          <span class="tx__amount">-$15.99</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ SECURITY ══════════════════════ -->
+      <section class="security section-pad" id="security">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Security</span>
+            <h2 class="h-section">
+              Your money deserves <em>serious protection.</em>
+            </h2>
+          </div>
+
+          <div class="security__grid">
+            <article class="sec-item reveal" style="--d: 0ms">
+              <div class="sec-item__icon">
+                <svg viewBox="0 0 24 24">
+                  <rect x="4" y="11" width="16" height="10" rx="2" />
+                  <path d="M8 11V7a4 4 0 118 0v4" />
+                </svg>
+              </div>
+              <h3>256-bit encryption</h3>
+              <p>
+                Bank-grade encryption at rest and in transit. Every connection
+                is encrypted end-to-end.
+              </p>
+            </article>
+
+            <article class="sec-item reveal" style="--d: 60ms">
+              <div class="sec-item__icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <h3>FDIC insured</h3>
+              <p>
+                Deposits up to $250,000 are covered by the Federal Deposit
+                Insurance Corporation.
+              </p>
+            </article>
+
+            <article class="sec-item reveal" style="--d: 120ms">
+              <div class="sec-item__icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+              </div>
+              <h3>SEC registered</h3>
+              <p>
+                ORBIS is a registered investment advisor with the Securities and
+                Exchange Commission.
+              </p>
+            </article>
+
+            <article class="sec-item reveal" style="--d: 180ms">
+              <div class="sec-item__icon">
+                <svg viewBox="0 0 24 24">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <path d="M9 9h6v6H9z" />
+                </svg>
+              </div>
+              <h3>SOC 2 Type II</h3>
+              <p>
+                Independently audited controls across the entire platform, every
+                single year.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ PRICING ══════════════════════ -->
+      <section class="pricing section-pad" id="pricing">
+        <div class="container">
+          <div class="section-head reveal" style="text-align: center">
+            <span class="eyebrow">Pricing</span>
+            <h2 class="h-section">Simple plans. <em>Serious leverage.</em></h2>
+            <p class="lead" style="margin-inline: auto">
+              Start free for 14 days. No card, no sales call, cancel anytime.
+            </p>
+          </div>
+
+          <div class="plans">
+            <article class="plan reveal" style="--d: 0ms">
+              <div class="plan__name">Essential</div>
+              <div class="plan__price">
+                <span class="amount">$9</span>
+                <span class="per">/ mo</span>
+              </div>
+              <p class="plan__desc">
+                For individuals who want clarity on their money.
+              </p>
+              <ul class="plan__list">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>Up
+                  to 3 accounts
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Portfolio tracking
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Spending categories
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Monthly reports
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn--ghost btn--block"
+                >Start free trial</a
+              >
+            </article>
+
+            <article class="plan plan--featured reveal" style="--d: 80ms">
+              <span class="plan__badge">Most popular</span>
+              <div class="plan__name">Premium</div>
+              <div class="plan__price">
+                <span class="amount">$29</span>
+                <span class="per">/ mo</span>
+              </div>
+              <p class="plan__desc">
+                For serious investors who want the full picture.
+              </p>
+              <ul class="plan__list">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Unlimited accounts
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Forward projections
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Scenario modeling
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Real-time alerts
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Priority support
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn--primary btn--block"
+                >Start free trial</a
+              >
+            </article>
+
+            <article class="plan reveal" style="--d: 160ms">
+              <div class="plan__name">Private</div>
+              <div class="plan__price">
+                <span class="amount">$99</span>
+                <span class="per">/ mo</span>
+              </div>
+              <p class="plan__desc">
+                For high-net-worth individuals and family offices.
+              </p>
+              <ul class="plan__list">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Everything in Premium
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Dedicated advisor
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Custom API access
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >White-glove onboarding
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn--ghost btn--block"
+                >Talk to us</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ TESTIMONIALS ══════════════════════ -->
+      <section class="testimonials section-pad" id="testimonials">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Customer stories</span>
+            <h2 class="h-section">
+              People who <em>see their money clearly.</em>
+            </h2>
+          </div>
+
+          <div class="tgrid">
+            <article class="tcard reveal" style="--d: 0ms">
+              <span class="tcard__quote" aria-hidden="true">"</span>
+              <div class="tcard__stars" aria-label="5 out of 5">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+              </div>
+              <p>
+                I finally understand what my money is actually doing. The
+                dashboard makes it feel less like a chore and more like a hobby.
+              </p>
+              <div class="tcard__person">
+                <div class="tcard__avatar">
+                  <img
+                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop"
+                    alt="Maya Reyes"
+                    loading="lazy"
+                    onerror="
+                      this.onerror = null;
+                      this.removeAttribute('src');
+                      this.classList.add('img-fail');
+                    "
+                  />
+                </div>
+                <div>
+                  <strong>Maya Reyes</strong>
+                  <span>Product designer · Berlin</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tcard reveal" style="--d: 80ms">
+              <span class="tcard__quote" aria-hidden="true">"</span>
+              <div class="tcard__stars" aria-label="5 out of 5">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+              </div>
+              <p>
+                I moved from three different apps to ORBIS in one weekend. The
+                forward projections alone have already paid for the subscription
+                twice over.
+              </p>
+              <div class="tcard__person">
+                <div class="tcard__avatar">
+                  <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+                    alt="Daniel Kaur"
+                    loading="lazy"
+                    onerror="
+                      this.onerror = null;
+                      this.removeAttribute('src');
+                      this.classList.add('img-fail');
+                    "
+                  />
+                </div>
+                <div>
+                  <strong>Daniel Kaur</strong>
+                  <span>Founder · Lisbon</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tcard reveal" style="--d: 160ms">
+              <span class="tcard__quote" aria-hidden="true">"</span>
+              <div class="tcard__stars" aria-label="5 out of 5">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+              </div>
+              <p>
+                The sidebar alone feels like a premium banking app. Every
+                section is a click away, and the charts just make sense.
+              </p>
+              <div class="tcard__person">
+                <div class="tcard__avatar">
+                  <img
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop"
+                    alt="Sofia Lindqvist"
+                    loading="lazy"
+                    onerror="
+                      this.onerror = null;
+                      this.removeAttribute('src');
+                      this.classList.add('img-fail');
+                    "
+                  />
+                </div>
+                <div>
+                  <strong>Tomás Silva</strong>
+                  <span>Investor · Madrid</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ CTA ══════════════════════ -->
+      <section class="cta section-pad" id="contact">
+        <div class="container">
+          <div class="cta__inner reveal">
+            <span class="eyebrow">Get started</span>
+            <h2 class="h-section">See your money <em>in a new light.</em></h2>
+            <p class="lead" style="margin: 16px auto 0">
+              Start your 14-day trial. Connect one account, see the dashboard,
+              and decide if clarity is worth $29 a month.
+            </p>
+
+            <form class="form" id="contactForm" novalidate>
+              <div class="field">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <div class="field__err" id="emailErr">
+                  Please enter a valid email address.
+                </div>
+              </div>
+              <button type="submit" class="btn btn--primary btn--block">
+                Start free trial
+              </button>
+              <p class="form__note">No card required · Cancel anytime</p>
+              <div class="form__success" id="formSuccess">
+                ✓ Check your inbox — your trial link is on the way.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ══════════════════════ FOOTER ══════════════════════ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a class="brand" href="#top">
+              <span class="brand__mark" aria-hidden="true">O</span>
+              <span class="brand__text">ORBIS<em>.</em></span>
+            </a>
+            <p>
+              The premium analytics platform for people who take their money
+              seriously. SEC registered · FDIC insured · SOC 2 Type II.
+            </p>
+          </div>
+
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#dashboard">Dashboard</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#security">Security</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#testimonials">Customers</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#top">About</a></li>
+              <li><a href="#top">Press</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#top">Terms</a></li>
+              <li><a href="#top">Privacy</a></li>
+              <li><a href="#top">Disclosures</a></li>
+              <li><a href="#top">Cookies</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© 2025 ORBIS Financial Systems. All rights reserved.</span>
+          <span class="footer__note">Photography via Unsplash</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
